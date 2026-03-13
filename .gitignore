@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+
+# Python tooling
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Docker / containers
+*.log
+docker-compose.override.yml
+.env
+.env.*
+
+# macOS / OS
+.DS_Store
+Thumbs.db
+
+# Node/npm (if used later for docs)
+node_modules/

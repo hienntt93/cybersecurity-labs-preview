@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  idor-demo:
+    image: python:3.11-slim
+    working_dir: /app
+    volumes:
+      - ./app:/app
+    command: sh -c "pip install -r requirements.txt && python app.py"
+    ports:
+      - "5000:5000"
